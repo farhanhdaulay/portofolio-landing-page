@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farhan Hikmatullah Daulay | Telecommunications Engineer & AI Developer</title>
+    <meta name="description" content="Portfolio of Farhan Hikmatullah Daulay - Telecommunications Engineer with expertise in 5G/LTE, AI, Embedded Systems, and Cloud Computing.">
+    <meta name="keywords" content="Farhan Daulay, Telecommunications Engineer, 5G, LTE, AI Developer, Portfolio">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particle Canvas Background -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Circuit Board SVG Overlay -->
+    <div class="circuit-overlay" id="circuitOverlay"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">FHD</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about" class="nav-link" data-text="About">About</a></li>
+                <li><a href="#experience" class="nav-link" data-text="Experience">Experience</a></li>
+                <li><a href="#education" class="nav-link" data-text="Education">Education</a></li>
+                <li><a href="#skills" class="nav-link" data-text="Skills">Skills</a></li>
+                <li><a href="#certifications" class="nav-link" data-text="Certs">Certs</a></li>
+                <li><a href="#contact" class="nav-link nav-link--cta" data-text="Contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span class="badge-text">Systems Online • Ready to Deploy</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line title-line--sub">Hi, I'm</span>
+                    <span class="title-line title-line--name glitch" data-text="Farhan Daulay">Farhan Daulay</span>
+                    <span class="title-line title-line--role">
+                        <span class="role-prefix">></span>
+                        <span class="typewriter" id="typewriter"></span>
+                        <span class="cursor">|</span>
+                    </span>
+                </h1>
+                <p class="hero-description">
+                    Telecommunications engineer with hands-on experience spanning <span class="highlight">5G/LTE core network</span> deployment, 
+                    <span class="highlight">RAN rollout management</span>, <span class="highlight">embedded AI development</span>, 
+                    and <span class="highlight">web-based IoT systems</span>.
+                </p>
+                <div class="hero-cta">
+                    <a href="#experience" class="btn btn-primary">
+                        <span class="btn-icon">⚡</span>
+                        Explore My Work
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span class="btn-icon">📡</span>
+                        Get in Touch
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="4">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="50">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Sites Deployed</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="5000">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Subscribers Supported</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="robot-frame">
+                    <div class="frame-corner frame-corner--tl"></div>
+                    <div class="frame-corner frame-corner--tr"></div>
+                    <div class="frame-corner frame-corner--bl"></div>
+                    <div class="frame-corner frame-corner--br"></div>
+                    <div class="robot-glow"></div>
+                    <img src="profile.jpg" alt="Farhan Daulay - Profile Picture" class="robot-image" id="robotImage">
+                    <div class="scan-line"></div>
+                </div>
+                <div class="orbit-ring">
+                    <div class="orbit-dot orbit-dot--1"></div>
+                    <div class="orbit-dot orbit-dot--2"></div>
+                    <div class="orbit-dot orbit-dot--3"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator" id="scrollIndicator">
+            <span class="scroll-text">Scroll Down</span>
+            <div class="scroll-arrow">
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;about&gt;</span>
+                <h2 class="section-title">System <span class="accent">Profile</span></h2>
+                <p class="section-subtitle">Core specifications and operational parameters</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card glass-card">
+                    <div class="card-icon">🛰️</div>
+                    <h3>Telecommunications</h3>
+                    <p>Expert in 5G/LTE core network deployment and RAN rollout management. Delivered enterprise Telco infrastructure at Huawei across 2G, 4G, and 5G networks.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="card-icon">🤖</div>
+                    <h3>Embedded AI</h3>
+                    <p>Built advanced Driver Monitoring System on NVIDIA Jetson using YOLOv26, PFLD, and 6DRepNet with real-time computer vision and actuator feedback.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="card-icon">☁️</div>
+                    <h3>Cloud & DevOps</h3>
+                    <p>Proficient in VMware, OpenStack, Kubernetes, Docker, and CI/CD pipelines. Experienced with Google Cloud Platform and cloud-based network functions.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="card-icon">🌐</div>
+                    <h3>IoT & Web Systems</h3>
+                    <p>Designed end-to-end IoT monitoring systems with MQTT, Mosquitto Broker, and Grafana. Full-stack web development with Laravel and JavaScript.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;experience&gt;</span>
+                <h2 class="section-title">Mission <span class="accent">Log</span></h2>
+                <p class="section-subtitle">Professional deployment history and operational records</p>
+            </div>
+            <div class="timeline">
+                <!-- Experience 1 -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-pulse"></div>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-header">
+                            <div class="timeline-meta">
+                                <span class="timeline-date">Jan 2025 – Aug 2025</span>
+                                <span class="timeline-location">📍 Jakarta, Indonesia</span>
+                            </div>
+                            <h3 class="timeline-title">Project Manager</h3>
+                            <h4 class="timeline-company">PT. Inti Bersaudara Utuh</h4>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Successfully managed and delivered RAN rollout across <strong>50+ base station sites</strong> throughout Indonesia, overseeing end-to-end implementation of BBU, RRU, and Antenna systems.</li>
+                            <li>Ensured <strong>100% on-time delivery</strong> of device configuration and commissioning milestones across all sites.</li>
+                            <li>Reduced site acceptance turnaround time by streamlining vendor coordination — maintaining <strong>zero critical network faults</strong> post-handover.</li>
+                            <li>Contributed to <strong>2 major bidding processes</strong> within Telkom Group for new infrastructure contracts.</li>
+                            <li>Participated in <strong>SDN migration tender</strong> for Telkomsel (Cisco → Huawei).</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">RAN Rollout</span>
+                            <span class="tag">Project Management</span>
+                            <span class="tag">BBU/RRU</span>
+                            <span class="tag">SDN</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience 2 -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-pulse"></div>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-header">
+                            <div class="timeline-meta">
+                                <span class="timeline-date">Sep 2023 – Dec 2024</span>
+                                <span class="timeline-location">📍 Jakarta, Indonesia</span>
+                            </div>
+                            <h3 class="timeline-title">Core Network Engineer</h3>
+                            <h4 class="timeline-company">PT. Huawei Tech Investment</h4>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Delivered and managed enterprise network infrastructure for Telco projects across <strong>2G, 4G, and 5G networks</strong>.</li>
+                            <li>Implemented Telco core network solutions using Huawei products (UNC AMF & SMF, CUPS vCGW & vDGW, CloudUGW vSPGW, CloudUSN vMME) supporting <strong>5,000+ subscribers</strong>.</li>
+                            <li>Configured and managed <strong>cloud-based network functions</strong> and virtualized infrastructure (VMware, OpenStack, Kubernetes).</li>
+                            <li>Conducted <strong>security monitoring</strong> and troubleshooting for Cloud OS, servers, and storage.</li>
+                            <li>Maintained <strong>100% network performance</strong> through periodic KPI monitoring and continuous optimization.</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">5G Core</span>
+                            <span class="tag">Huawei</span>
+                            <span class="tag">VMware</span>
+                            <span class="tag">Kubernetes</span>
+                            <span class="tag">OpenStack</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience 3 -->
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker">
+                        <div class="marker-dot"></div>
+                        <div class="marker-pulse"></div>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <div class="timeline-header">
+                            <div class="timeline-meta">
+                                <span class="timeline-date">Nov 2021 – Jun 2022</span>
+                                <span class="timeline-location">📍 Jakarta, Indonesia</span>
+                            </div>
+                            <h3 class="timeline-title">Front End Developer Intern</h3>
+                            <h4 class="timeline-company">PT. Intikom Berlian Mustika</h4>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Led full-cycle development of an <strong>HR Management System</strong> revamp — employee info, attendance tracking, time management, and loan processing.</li>
+                            <li>Built with <strong>Laravel (PHP), JavaScript, and Microsoft SQL Server</strong>.</li>
+                            <li>Managed sprint planning and biweekly progress reporting as <strong>team lead</strong>.</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Laravel</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">SQL Server</span>
+                            <span class="tag">Team Lead</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education" id="education">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;education&gt;</span>
+                <h2 class="section-title">Knowledge <span class="accent">Database</span></h2>
+                <p class="section-subtitle">Academic training modules and research outputs</p>
+            </div>
+            <div class="edu-grid">
+                <div class="edu-card glass-card" data-aos="fade-right">
+                    <div class="edu-status">
+                        <span class="status-dot status-dot--active"></span>
+                        <span>Currently Active</span>
+                    </div>
+                    <div class="edu-icon">🎓</div>
+                    <h3 class="edu-degree">Master of Electrical Engineering</h3>
+                    <h4 class="edu-school">Tatung University</h4>
+                    <p class="edu-location">📍 Taipei, Taiwan • Sep 2025 – Present</p>
+                    <p class="edu-field">Telecommunications, Electrical Engineering Department</p>
+                    <ul class="edu-details">
+                        <li>Coursework: 5G NR, LTE, 6G evolution, neural networks, deep learning, OFDM systems, WiSE simulation, MATLAB signal processing.</li>
+                        <li><strong>Applied Project:</strong> Driver Monitoring System for drowsiness, yawning & head distraction detection using YOLOv26, PFLD, 6DRepNet on NVIDIA Jetson Orin Nano Super.</li>
+                    </ul>
+                </div>
+                <div class="edu-card glass-card" data-aos="fade-left">
+                    <div class="edu-status">
+                        <span class="status-dot status-dot--completed"></span>
+                        <span>Completed</span>
+                    </div>
+                    <div class="edu-icon">🏛️</div>
+                    <h3 class="edu-degree">Bachelor of Applied Science</h3>
+                    <h4 class="edu-school">Universitas Gadjah Mada</h4>
+                    <p class="edu-location">📍 Yogyakarta, Indonesia • Aug 2019 – Aug 2023</p>
+                    <p class="edu-field">Internet Engineering Technology • GPA: 3.83/4.00</p>
+                    <ul class="edu-details">
+                        <li><strong>Thesis:</strong> Implementation of MQTT Protocol, Mosquitto Broker, and Grafana in a Web-Based Water Level & Electric Current Monitoring System.</li>
+                        <li><strong>Finalist (Top 10)</strong> – Gemastik XV 2022 (National Competition by Kemendikbud RI).</li>
+                        <li><strong>Bangkit Academy 2022</strong> by Google, Tokopedia, Gojek & Traveloka — Cloud Computing path. Capstone: DeScam app on GCP.</li>
+                        <li>CCNA Certified — Cisco Networking Academy.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;skills&gt;</span>
+                <h2 class="section-title">Tech <span class="accent">Arsenal</span></h2>
+                <p class="section-subtitle">Loaded modules and operational capabilities</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category glass-card" data-aos="fade-up">
+                    <div class="skill-category-header">
+                        <span class="skill-icon">📡</span>
+                        <h3>Network & Telecom</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-chip">5G/LTE Core Network</div>
+                        <div class="skill-chip">RAN Deployment</div>
+                        <div class="skill-chip">5G NR</div>
+                        <div class="skill-chip">OFDM</div>
+                        <div class="skill-chip">Network Security</div>
+                        <div class="skill-chip">Cyber Security</div>
+                    </div>
+                </div>
+                <div class="skill-category glass-card" data-aos="fade-up" data-delay="100">
+                    <div class="skill-category-header">
+                        <span class="skill-icon">🧠</span>
+                        <h3>AI & Machine Learning</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-chip">Deep Learning</div>
+                        <div class="skill-chip">Neural Networks</div>
+                        <div class="skill-chip">PyTorch</div>
+                        <div class="skill-chip">TensorFlow</div>
+                        <div class="skill-chip">Computer Vision</div>
+                        <div class="skill-chip">YOLOv26</div>
+                    </div>
+                </div>
+                <div class="skill-category glass-card" data-aos="fade-up" data-delay="200">
+                    <div class="skill-category-header">
+                        <span class="skill-icon">🔧</span>
+                        <h3>Embedded & IoT</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-chip">NVIDIA Jetson</div>
+                        <div class="skill-chip">PFLD</div>
+                        <div class="skill-chip">6DRepNet</div>
+                        <div class="skill-chip">MQTT</div>
+                        <div class="skill-chip">Mosquitto</div>
+                        <div class="skill-chip">Grafana</div>
+                    </div>
+                </div>
+                <div class="skill-category glass-card" data-aos="fade-up" data-delay="300">
+                    <div class="skill-category-header">
+                        <span class="skill-icon">☁️</span>
+                        <h3>Cloud & DevOps</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-chip">Google Cloud</div>
+                        <div class="skill-chip">VMware</div>
+                        <div class="skill-chip">OpenStack</div>
+                        <div class="skill-chip">Kubernetes</div>
+                        <div class="skill-chip">Docker</div>
+                        <div class="skill-chip">CI/CD</div>
+                        <div class="skill-chip">GitHub Actions</div>
+                    </div>
+                </div>
+                <div class="skill-category glass-card" data-aos="fade-up" data-delay="400">
+                    <div class="skill-category-header">
+                        <span class="skill-icon">💻</span>
+                        <h3>Development</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-chip">Laravel</div>
+                        <div class="skill-chip">JavaScript</div>
+                        <div class="skill-chip">SQL</div>
+                        <div class="skill-chip">MATLAB</div>
+                        <div class="skill-chip">WiSE Simulation</div>
+                        <div class="skill-chip">PHP</div>
+                    </div>
+                </div>
+                <div class="skill-category glass-card" data-aos="fade-up" data-delay="500">
+                    <div class="skill-category-header">
+                        <span class="skill-icon">🎯</span>
+                        <h3>Management</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-chip">Project Management</div>
+                        <div class="skill-chip">Team Leadership</div>
+                        <div class="skill-chip">Sprint Planning</div>
+                        <div class="skill-chip">Vendor Coordination</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section certifications" id="certifications">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;certifications&gt;</span>
+                <h2 class="section-title">Access <span class="accent">Credentials</span></h2>
+                <p class="section-subtitle">Verified certifications and language protocols</p>
+            </div>
+            <div class="cert-grid">
+                <div class="cert-card glass-card" data-aos="zoom-in">
+                    <div class="cert-badge">🏅</div>
+                    <h4>Network Operation Certificate</h4>
+                    <p class="cert-issuer">Huawei • 2023</p>
+                </div>
+                <div class="cert-card glass-card" data-aos="zoom-in" data-delay="100">
+                    <div class="cert-badge">🛡️</div>
+                    <h4>Cyber Security Certificate for Service Work</h4>
+                    <p class="cert-issuer">Huawei • 2023</p>
+                </div>
+                <div class="cert-card glass-card" data-aos="zoom-in" data-delay="200">
+                    <div class="cert-badge">☁️</div>
+                    <h4>Cloud Security Associate</h4>
+                    <p class="cert-issuer">Alibaba Cloud • 2023</p>
+                </div>
+                <div class="cert-card glass-card" data-aos="zoom-in" data-delay="300">
+                    <div class="cert-badge">🌐</div>
+                    <h4>CCNA</h4>
+                    <p class="cert-issuer">Cisco Networking Academy</p>
+                </div>
+                <div class="cert-card glass-card" data-aos="zoom-in" data-delay="400">
+                    <div class="cert-badge">⚙️</div>
+                    <h4>DevNet — Network Programmability</h4>
+                    <p class="cert-issuer">Cisco</p>
+                </div>
+            </div>
+            <div class="lang-section">
+                <h3 class="lang-title">Language Protocols</h3>
+                <div class="lang-grid">
+                    <div class="lang-card glass-card">
+                        <div class="lang-flag">🇬🇧</div>
+                        <h4>English</h4>
+                        <p class="lang-score">TOEFL ITP: <strong>597</strong></p>
+                        <div class="lang-bar">
+                            <div class="lang-progress" data-width="95"></div>
+                        </div>
+                    </div>
+                    <div class="lang-card glass-card">
+                        <div class="lang-flag">🇹🇼</div>
+                        <h4>Mandarin Chinese</h4>
+                        <p class="lang-score">TOCFL A2 • Listening: <strong>455</strong> • Reading: <strong>510</strong></p>
+                        <div class="lang-bar">
+                            <div class="lang-progress" data-width="45"></div>
+                        </div>
+                    </div>
+                    <div class="lang-card glass-card">
+                        <div class="lang-flag">🇮🇩</div>
+                        <h4>Indonesian</h4>
+                        <p class="lang-score">Native Speaker</p>
+                        <div class="lang-bar">
+                            <div class="lang-progress" data-width="100"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">&lt;contact&gt;</span>
+                <h2 class="section-title">Establish <span class="accent">Connection</span></h2>
+                <p class="section-subtitle">Initialize communication protocol</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item glass-card">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-detail">
+                            <span class="contact-label">Email Protocol</span>
+                            <a href="mailto:farhanhdaulay@gmail.com" class="contact-value">farhanhdaulay@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item glass-card">
+                        <div class="contact-icon">📱</div>
+                        <div class="contact-detail">
+                            <span class="contact-label">Direct Channel</span>
+                            <a href="tel:+6282328565546" class="contact-value">082328565546</a>
+                        </div>
+                    </div>
+                    <div class="contact-item glass-card">
+                        <div class="contact-icon">💼</div>
+                        <div class="contact-detail">
+                            <span class="contact-label">Network Link</span>
+                            <a href="https://linkedin.com/in/farhandaulay" target="_blank" rel="noopener" class="contact-value">linkedin.com/in/farhandaulay</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper glass-card">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Identifier</label>
+                            <input type="text" id="name" class="form-input" placeholder="Enter your name..." required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Return Address</label>
+                            <input type="email" id="email" class="form-input" placeholder="Enter your email..." required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Transmission Data</label>
+                            <textarea id="message" class="form-input form-textarea" placeholder="Type your message..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span class="btn-icon">🚀</span>
+                            Transmit Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>
+                    <span class="logo-text">FHD</span>
+                    <span class="logo-bracket">/&gt;</span>
+                </div>
+                <p class="footer-text">Designed & Built by Farhan Hikmatullah Daulay</p>
+                <p class="footer-copy">&copy; 2025 All rights reserved. • Powered by Innovation 🤖</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
